@@ -266,7 +266,7 @@ Each project reflects my ability to turn raw information into meaningful, busine
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=rajeevtiwari8055&repo=rajeevtiwari.github.io&theme=tokyonight&bg_color=000000&hide_border=true" />
 </p> -->
 
-<!-- ## 💡 ##Tip: -->
+<!-- ## 💡 Tip: -->
 <img src="Bulb.gif" width="40"><img src="Tips.gif" width="60">🌟 *Each project embodies my commitment to transforming data and ideas into impactful outcomes — from dynamic data models and interactive dashboards to professional business presentations and insightful reports. These works reflect both technical precision and a deep understanding of business storytelling.*
 
 <!-- ## 🧠 Code Snippets  -->
