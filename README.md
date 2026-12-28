@@ -1,7 +1,7 @@
 <!-- I'm Rajeev ```verified```-->
 
 <h2><img width="30" alt="GitHub" src="Gitcolor.png" />&nbsp;Hi I'm <a href="https://rajeevtiwari8055.github.io/" target="_blank">Rajeev</a>
-<img width="30" alt="Green sign" src="Green sign.gif" /></h2>
+<img width="30" alt="Green sign" src="Green sign.gif"/></h2>
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:A855F7&height=200&section=header&text=Aspiring%20Data%20Analyst!&fontSize=60&fontColor=fff&animation=fadeIn&fontAlignY=35&desc=Building%20Solutions,%20One%20Line%20at%20a%20Time&descAlignY=55&descSize=20" width="100%"/>
