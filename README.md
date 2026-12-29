@@ -317,9 +317,6 @@ Each project reflects my ability to turn raw information into meaningful, busine
 
 <!-- 🔥 REPOSITORY ACTIVITY -->
 ![Security Verified](https://img.shields.io/badge/Security-Verified-006400?style=for-the-badge&logo=github&logoColor=white&labelColor=000000)
-
-
-
 ![Last Commit](https://img.shields.io/github/last-commit/rajeevtiwari8055/Practice-repo?style=for-the-badge&logo=git&label=Last%20Commit&color=ff1493&labelColor=000000)
 
 
