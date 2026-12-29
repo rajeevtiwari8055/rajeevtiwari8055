@@ -315,6 +315,24 @@ Each project reflects my ability to turn raw information into meaningful, busine
 ![Security](https://img.shields.io/badge/Security-Verified-228B22?style=for-the-badge&logo=github)
 ![Last Commit](https://img.shields.io/github/last-commit/rajeevtiwari8055/rajeevtiwari8055?style=for-the-badge&logo=git)
 
+
+<!-- 🔥 REPOSITORY ACTIVITY -->
+
+<p align="center">
+  <img src="https://img.shields.io/github/last-commit/rajeevtiwari8055/Practice-repo?style=for-the-badge&color=ff1493&labelColor=000000" alt="Last Commit" />
+
+  
+<!-- 🔥 REPOSITORY ACTIVITY -->
+
+
+  
+![Last Commit](https://img.shields.io/github/last-commit/rajeevtiwari8055/Practice-repo?style=for-the-badge&color=ff1493&labelColor=000000)
+
+
+![Last Commit](https://img.shields.io/github/last-commit/rajeevtiwari8055/Practice-repo?style=for-the-badge&logo=github&label=Last%20Commit&color=ff1493&labelColor=000000)
+
+  
+
 <!-- ## 🧮 GitHub Metrics -->
 <!-- <img src="Metrics.gif" height="50" width="150"> -->
 <img src="Metrics1.gif" width="40">&nbsp;***GitHub Metrics***
