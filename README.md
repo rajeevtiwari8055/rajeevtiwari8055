@@ -331,6 +331,10 @@ Each project reflects my ability to turn raw information into meaningful, busine
 
 ![Last Commit](https://img.shields.io/github/last-commit/rajeevtiwari8055/Practice-repo?style=for-the-badge&logo=github&label=Last%20Commit&color=ff1493&labelColor=000000)
 
+
+
+![Last Commit](https://img.shields.io/github/last-commit/rajeevtiwari8055/Practice-repo?style=for-the-badge&logo=git&label=Last%20Commit&color=ff1493&labelColor=000000)
+
   
 
 <!-- ## 🧮 GitHub Metrics -->
